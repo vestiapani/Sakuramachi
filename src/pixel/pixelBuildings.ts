@@ -405,7 +405,7 @@ export function drawBuildingEmissivePass(ctx: CanvasRenderingContext2D, b: Build
   const h = b.visualH * TILE;
   const topY = baseY - h;
 
-  const paintGlowPane = (gx: number, gy: number, gw: number, gh: number, fill: string, core: string) => {
+  const paintGlowPane = (ctx: CanvasRenderingContext2D, gx: number, gy: number, gw: number, gh: number, fill: string, core: string) => {
     px(ctx, gx, gy, gw, gh, '#2b201c');
     px(ctx, gx + 1, gy + 1, gw - 2, gh - 2, fill);
     px(ctx, gx + 2, gy + 2, gw - 4, Math.max(2, Math.floor((gh - 4) * 0.68)), core);

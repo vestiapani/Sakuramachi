@@ -530,7 +530,7 @@ class SoundEngine {
       this.noiseNode = src;
       this.rainGain = gain;
     } else if (this.rainGain) {
-      this.rainGain.gain.setTargetAtTime(0.025, this.ctx.currentTime, 0.25);
+      this.rainGain.gain.setTargetAtTime(0.025, ctx.currentTime, 0.25);
     }
   }
 }
